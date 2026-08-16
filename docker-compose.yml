@@ -1,0 +1,9 @@
+services:
+  web:
+    build: .
+    container_name: limewire
+    ports:
+      - "80:80"
+    volumes:
+      - ./:/var/www/html
+

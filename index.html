@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Temu Limewire</title>
+		<link rel="stylesheet" href="styles.css">
+		<script src="script.js" defer></script>
+	</head>
+
+	<body>
+		<header>
+			<p>Temu Limewire</p>
+		</header>
+
+		<main>
+			<section>
+				<form action="upload.php" method="POST" enctype="multipart/form-data">
+					<button type="button" name="file_upload" onclick="document.getElementById('file').click();">
+						<h2>click to upload your files</h2>
+						<h3 class="file_name" id="file_name">no file uploaded yet</h3>
+					</button>
+					<input type="file" id="file" name="file" style="display:none" onchange="showFileName(this)">
+					<br>
+					<button type="submit" name="submit" class="upload_button"><h2>Upload</h2></button>
+					<br>
+					<p id="link" style="margin-top: 32px; color: #808080; font-weight: 700">
+						Download or view uploaded files <a href="uploads">here</a>
+					</p>
+				</form>
+			</section>
+		</main>
+	</body>
+</html>
